@@ -1,0 +1,16 @@
+Algorithme : Compter les voyelles dans une phrase  
+Début 
+    // Initialisation 
+    voyelles ← 0 
+    phrase ← "Bonjour tout le monde." 
+ 
+    // Analyser chaque caractère 
+    Pour i de 1 à longueur(phrase) faire 
+        Si phrase[i] ∈ ['a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'] alors 
+            voyelles ← voyelles + 1 
+        FinSi 
+    FinPour 
+ 
+    // Afficher le résultat 
+    Afficher "Le nombre de voyelles dans la phrase est : ", voyelles 
+Fin 

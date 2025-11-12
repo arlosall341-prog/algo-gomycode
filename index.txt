@@ -1,0 +1,15 @@
+ algorithme qui lit une phrase
+    Algorithme : 
+Début 
+    // Initialisation 
+    longueur ← 0 
+    phrase ← "Bonjour tout le monde." 
+ 
+    // Analyser chaque caractère 
+    Pour i de 1 à longueur(phrase) faire 
+        longueur ← longueur + 1 
+    FinPour 
+ 
+    // Afficher le résultat 
+    Afficher "La longueur de la phrase est : ", longueur 
+Fin

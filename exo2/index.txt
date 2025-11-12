@@ -1,0 +1,17 @@
+    Algorithme : Compter le nombre de mots
+ 
+Début 
+    // Initialisation 
+    mots   ←  1           // On commence à 1 car il y a toujours au moins un mot 
+    phrase  ← "Je suis très content." 
+ 
+    // Analyser chaque caractère 
+    Pour i de 1 à longueur(phrase) faire 
+        Si phrase[i] = " " alors 
+            mots ← mots + 1 
+        FinSi 
+    FinPour 
+ 
+    // Afficher le résultat 
+    Afficher "Le nombre de mots dans la phrase est : ", mots
+fin

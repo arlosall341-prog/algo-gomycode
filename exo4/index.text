@@ -1,0 +1,16 @@
+ Algorithme :  Compter les mots dans une phrase avec un seul mot
+Début 
+    // Initialisation 
+    mots  ←  1           // On commence à 1 pour gérer le cas du seul mot 
+    phrase  ← "Bonjour" 
+ 
+    // Analyser chaque caractère 
+    Pour i de 1 à longueur(phrase) faire 
+        Si phrase[i] = " " alors 
+            mots ← mots + 1 
+        FinSi 
+    FinPour 
+ 
+    // Afficher le résultat 
+    Afficher "Le nombre de mots dans la phrase est : ", mots
+Fin

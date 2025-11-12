@@ -1,0 +1,19 @@
+Algorithme : Calculer la longueur de la phrase et le nombre de mots en une seule boucle
+Début 
+    // Initialisation 
+    longueur ← 0 
+    mots  ←  1           // On commence à 1 pour gérer le premier mot 
+    phrase  ←  "Je mange une pomme." 
+ 
+    // Analyser chaque caractère 
+    Pour i de 1 à longueur(phrase) faire 
+        longueur  ←  longueur + 1 
+        Si phrase[i] = " " alors 
+            mots ← mots + 1 
+        FinSi 
+    FinPour 
+ 
+    // Afficher les résultats 
+    Afficher "La longueur de la phrase est : ", longueur 
+    Afficher "Le nombre de mots dans la phrase est : ", mots 
+Fin
